@@ -58,20 +58,20 @@ services:
         - action: rebuild
           path: ./uv.lock
 
-  postgres:
-    restart: no
-    environment:
-      - POSTGRES_INITDB_ARGS=--username=${POSTGRES_USER}
-    ports:
-      - "5433:5432"
+  # postgres:
+  #   restart: no
+  #   environment:
+  #     - POSTGRES_INITDB_ARGS=--username=${POSTGRES_USER}
+  #   ports:
+  #     - "5433:5432"
 
-  pgadmin4:
-    restart: no
+  # pgadmin4:
+  #   restart: no
 
 volumes:
-  pg_data:
-    name: django_shop_postgres_dev_data
-  pgadmin_data:
-    name: django_shop_pgadmin_dev_data
+  # pg_data:
+  #   name: django_shop_postgres_dev_data
+  # pgadmin_data:
+  #   name: django_shop_pgadmin_dev_data
   static_volume:
     name: django_shop_staticfiles_dev_data
